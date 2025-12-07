@@ -1,0 +1,13 @@
+# Cloudflareの設定ファイル
+# wrangler.toml は Cloudflare Workers/Pages の設定を管理します
+
+name = "cloudflare-sample"
+compatibility_date = "2025-12-07"
+
+# Pages設定
+pages_build_output_dir = ".vercel/output/static"
+
+# KV Namespace（後で使用）
+# [[kv_namespaces]]
+# binding = "MY_KV"
+# id = "your-kv-namespace-id"
